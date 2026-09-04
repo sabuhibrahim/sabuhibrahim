@@ -1,83 +1,19 @@
-# Hi, I'm Sabuhi Ibrahimov 👋
+# Hi, I'm Sabuhi 👋
 
-Full Stack Developer focused on building SaaS platforms, AI-powered applications, and scalable backend systems.
+Software engineer from Baku, building practical web and mobile products from idea to production.
 
-I have nearly 7 years of experience developing web, mobile, and backend applications. My primary expertise is backend development with Python and FastAPI, while also working across the frontend with React, Next.js, and mobile development using Flutter.
+I mainly work on backend systems with **Python, FastAPI, Django, PostgreSQL, Redis, and Celery**, while also shipping interfaces with **React, Next.js, TypeScript, and Flutter**.
 
-## 🚀 Current Focus
+### What I'm building
 
-* Building SaaS products
-* AI-powered applications
-* Mobile development with Flutter
-* Backend architecture and API design
-* Product development from idea to production
+**[PostHandy](https://posthandy.com)** — a mobile content creation platform that turns photos and video clips into ready-to-share reels, videos, and image posts using template-driven workflows.
 
-## 🛠 Tech Stack
+I also work on AI integrations, asynchronous processing, media pipelines, SaaS products, and the infrastructure needed to keep them running.
 
-### Backend
+### Tools I use
 
-* Python
-* FastAPI
-* Django
-* Django REST Framework
-* Node.js
-* NestJS
+`Python` · `FastAPI` · `Django` · `PostgreSQL` · `Redis` · `Celery` · `Docker` · `TypeScript` · `React` · `Next.js` · `Flutter`
 
-### Frontend
+### Let's connect
 
-* React
-* Next.js
-* TypeScript
-* JavaScript
-
-### Mobile
-
-* Flutter
-* Dart
-
-### Databases
-
-* PostgreSQL
-* MongoDB
-* Redis
-* MySQL
-
-### Infrastructure
-
-* Docker
-* Linux
-* AWS
-* Google Cloud Platform
-
-## 📌 Featured Projects
-
-### PostHandy
-
-AI-powered content creation platform available on iOS and Android.
-
-Features:
-
-* AI-generated content
-* Multilingual support (15+ languages)
-* Social media content generation
-* Subscription management
-* Cross-platform mobile application
-
-### StoryBuddy (NağılDostu)
-
-AI-assisted storytelling platform for children featuring stories, educational content, audio narration, and multilingual support.
-
-## 🌱 Interests
-
-* SaaS
-* Artificial Intelligence
-* Product Development
-* Startup Ecosystems
-* Software Architecture
-* Automation
-
-## 📫 Connect With Me
-
-* LinkedIn: https://linkedin.com/in/sabuhi-ibrahimov-0ab749198
-* GitHub: https://github.com/sabuhibrahim
-
+[LinkedIn](https://linkedin.com/in/sabuhi-ibrahimov-0ab749198) · [GitHub](https://github.com/sabuhibrahim)
